@@ -20,7 +20,7 @@ This is amethyst.social, the download page for Amethyst, a Nostr client for Andr
 - `/src/pages/`: `Index` (the whole page) and `NotFound`
 - `/src/lib/`: Utilities — `downloads.ts` (platform detection, release file matching, store links), `utils.ts` (`cn`, `publicUrl`)
 - `/src/test/`: Test setup (`setup.ts`) and tests
-- `/public/`: Static assets
+- `/public/`: Static assets. `/public/app/` redirects amethyst.social/app to the web version at app.amethyst.social, which is published from the Amethyst repo
 - `App.tsx`: Renders `AppRouter`; add context providers here if the site ever needs one
 - `AppRouter.tsx`: Picks `Index` or `NotFound` from `window.location.pathname`. There is no router library; add one if the site ever needs a second real page.
 

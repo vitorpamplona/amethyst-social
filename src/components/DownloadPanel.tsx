@@ -11,6 +11,7 @@ import {
   PLATFORMS,
   PLAY_STORE_URL,
   resolveDownloads,
+  WEB_APP_URL,
   ZAPSTORE_URL,
   type DetectedPlatform,
   type DownloadLink,
@@ -272,6 +273,8 @@ export function DownloadPanel({ release }: { release: Release | null }) {
           <Panel links={links} />
         </div>
       )}
+
+      <PrimaryButton href={WEB_APP_URL} title="Open in your browser" sub="Nothing to install" variant="outline" />
     </div>
   );
 }

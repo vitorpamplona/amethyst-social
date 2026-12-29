@@ -1,6 +1,8 @@
 export const REPO_URL = 'https://github.com/vitorpamplona/amethyst';
 export const RELEASES_URL = `${REPO_URL}/releases/latest`;
 export const LATEST_RELEASE_API = 'https://api.github.com/repos/vitorpamplona/amethyst/releases/latest';
+/** The web version. `public/app/` sends amethyst.social/app here. */
+export const WEB_APP_URL = 'https://app.amethyst.social/';
 export const ZAPSTORE_URL = 'https://zapstore.dev/apps/com.vitorpamplona.amethyst';
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.vitorpamplona.amethyst';
 export const OBTAINIUM_URL = 'https://github.com/ImranR98/Obtainium';
